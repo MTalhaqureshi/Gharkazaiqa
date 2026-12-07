@@ -52,7 +52,7 @@ const FeedbackModal = ({ order, onClose, onSuccess }) => {
     setLoading(true);
     try {
       await axios.post(
-        `${import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app'}/api/feedback`,
+        `${import.meta.env.VITE_API_URL || ''}/api/feedback`,
         { ...formData, orderId: order._id },
         { withCredentials: true }
       );

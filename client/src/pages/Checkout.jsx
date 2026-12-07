@@ -6,7 +6,7 @@ import { CartContext } from '../context/CartContext';
 import { ShieldCheck, CheckCircle2, MapPin, ShoppingBag, ArrowLeft, LogIn, UserPlus, Tag } from 'lucide-react';
 import OrderSuccessModal from '../components/OrderSuccessModal';
 
-const API = import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app';
+const API = import.meta.env.VITE_API_URL || '';
 
 const Checkout = () => {
   const { user } = useContext(AuthContext);

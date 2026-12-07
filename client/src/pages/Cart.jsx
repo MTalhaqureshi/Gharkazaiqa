@@ -10,7 +10,7 @@ import {
   ShieldCheck, Clock, Tag, Building2, User, Check
 } from 'lucide-react';
 
-const API = import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app';
+const API = import.meta.env.VITE_API_URL || '';
 
 const Cart = () => {
   const { user } = useContext(AuthContext);

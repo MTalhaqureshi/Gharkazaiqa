@@ -10,7 +10,7 @@ import MealDetailModal from '../components/MealDetailModal';
 import SpecialOfferModal from '../components/SpecialOfferModal';
 import { TiltCard3D, Reveal3D, useSlidingIndicator } from '../components/MotionPrimitives';
 
-const API = import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app';
+const API = import.meta.env.VITE_API_URL || '';
 
 const CATEGORIES = [
   { id: 'all', label: 'All dishes' },

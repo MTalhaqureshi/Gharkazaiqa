@@ -13,7 +13,7 @@ import TiffinStage3D from '../components/TiffinStage3D';
 import { TiltCard3D, Reveal3D } from '../components/MotionPrimitives';
 import { BrandMark } from '../components/BrandMark';
 
-const API = import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app';
+const API = import.meta.env.VITE_API_URL || '';
 
 const DEFAULT_HERO_MEAL = {
   title: 'Chicken Biryani',

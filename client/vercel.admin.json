@@ -4,6 +4,10 @@
   "outputDirectory": "admin/dist",
   "rewrites": [
     {
+      "source": "/api/:path*",
+      "destination": "https://gharkazaiqa-api.vercel.app/api/:path*"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

@@ -570,6 +570,8 @@ ADMIN_PHONE=03001234567
 VITE_API_URL=http://localhost:5000
 ```
 
+Vercel customer and admin deployments proxy `/api/*` through their own domains so the browser sends the authentication cookie as a first-party cookie. Do not set `VITE_API_URL` to the separate API domain in those Production environments.
+
 ---
 
 ### 7.2 Local Development Commands
