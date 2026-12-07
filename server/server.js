@@ -75,7 +75,7 @@ app.use(errorHandler);
 const PORT = process.env.PORT || 5000;
 const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/ghar-ka-zaiqa';
 
-mongoose.connect(MONGO_URI)
+const databaseConnection = mongoose.connect(MONGO_URI)
   .then(async () => {
     console.log('✅ Connected to MongoDB');
 
@@ -110,6 +110,12 @@ mongoose.connect(MONGO_URI)
       console.warn('Notice: Could not seed default offers:', seedErr.message);
     }
 
-    app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
+    if (require.main === module) {
+      app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
+    }
   })
   .catch((err) => console.log('❌ MongoDB connection error:', err));
+
+app.databaseConnection = databaseConnection;
+
+module.exports = app;
