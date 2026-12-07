@@ -14,7 +14,11 @@ const createAdmin = async () => {
       process.exit(1);
     }
 
-    await mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/ghar-ka-zaiqa');
+    await mongoose.connect(
+      process.env.MONGODB_URI ||
+      process.env.MONGO_URI ||
+      'mongodb://localhost:27017/ghar-ka-zaiqa'
+    );
     const existing = await User.findOne({ email });
     if (existing) {
       console.log('ℹ️  Admin already exists:', existing.email);

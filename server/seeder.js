@@ -7,7 +7,11 @@ dotenv.config();
 
 const seedData = async () => {
   try {
-    await mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/ghar-ka-zaiqa');
+    await mongoose.connect(
+      process.env.MONGODB_URI ||
+      process.env.MONGO_URI ||
+      'mongodb://localhost:27017/ghar-ka-zaiqa'
+    );
     // Remove any legacy user accounts that had role 'cook'
     await User.deleteMany({ role: 'cook' });
     await Cook.deleteMany();

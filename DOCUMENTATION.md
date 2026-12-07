@@ -554,6 +554,7 @@ Runs as a standalone single-page application on **Port 5174**:
 ```ini
 PORT=5000
 MONGO_URI=mongodb://localhost:27017/ghar-ka-zaiqa
+# Vercel MongoDB Atlas integration provides MONGODB_URI in production
 JWT_SECRET=your_super_secret_jwt_key_at_least_32_characters_long
 CLIENT_ORIGINS=http://localhost:5173,http://localhost:5174
 NODE_ENV=development

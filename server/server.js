@@ -73,7 +73,10 @@ app.use((req, res) => res.status(404).json({ message: 'Endpoint not found.' }));
 app.use(errorHandler);
 
 const PORT = process.env.PORT || 5000;
-const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/ghar-ka-zaiqa';
+const MONGO_URI =
+  process.env.MONGODB_URI ||
+  process.env.MONGO_URI ||
+  'mongodb://localhost:27017/ghar-ka-zaiqa';
 
 const databaseConnection = mongoose.connect(MONGO_URI)
   .then(async () => {
