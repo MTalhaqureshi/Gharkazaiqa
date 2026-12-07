@@ -12,7 +12,7 @@ import { useModalFocus } from '../../src/hooks/useModalFocus';
 import BrandMark from '../../src/components/BrandMark';
 import { useSlidingIndicator } from '../../src/components/MotionPrimitives';
 
-const API = import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app';
+const API = import.meta.env.VITE_API_URL || '';
 
 const INPUT_CLS =
   'w-full px-3 py-2 bg-white border border-[#0F172A]/15 rounded-lg text-sm text-[#0F172A] placeholder:text-[#94A3B8] focus:outline-none focus:border-[#C2410C] focus:ring-1 focus:ring-[#C2410C] transition-colors duration-150';
