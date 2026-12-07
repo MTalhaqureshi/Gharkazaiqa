@@ -23,13 +23,13 @@ const Login = () => {
     try {
       const data = await login(email, password);
       if (data.role === 'admin') {
-        window.location.href = 'http://localhost:5174';
+        window.location.href = 'https://gharkazaiqa-admin.vercel.app';
       } else {
         navigate(redirectTarget);
       }
     } catch (err) {
       const msg = !err.response
-        ? 'Cannot reach backend server on http://localhost:5000. Please ensure the server is running.'
+        ? 'Cannot reach the deployed backend server. Please try again.'
         : err.response.data?.message || 'Sign in failed. Check your credentials.';
       setError(msg);
       requestAnimationFrame(() => errorRef.current?.focus());

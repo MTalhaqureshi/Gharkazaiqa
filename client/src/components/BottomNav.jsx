@@ -128,7 +128,7 @@ const BottomNav = () => {
 
               {user && user.role === 'admin' && (
                 <a
-                  href="http://localhost:5174"
+                  href="https://gharkazaiqa-admin.vercel.app"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full flex items-center justify-between p-3 rounded-xl bg-paper-raised border border-[#1F140E]/[0.08] text-paper-ink text-sm transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] active:scale-[0.99]"

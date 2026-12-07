@@ -27,7 +27,7 @@ const ScrollToTop = () => {
 
 const RedirectToAdminPortal = () => {
   useEffect(() => {
-    window.location.href = 'http://localhost:5174';
+    window.location.href = 'https://gharkazaiqa-admin.vercel.app';
   }, []);
   return (
     <div className="text-center py-24 max-w-md mx-auto">
@@ -37,7 +37,7 @@ const RedirectToAdminPortal = () => {
           The admin console runs on port 5174 to keep customer and staff sessions isolated.
         </p>
         <a
-          href="http://localhost:5174"
+          href="https://gharkazaiqa-admin.vercel.app"
           className="inline-block bg-brand-saffron text-white px-5 py-2.5 rounded-xl font-medium hover:bg-brand-saffronHover transition-colors duration-150 text-sm"
         >
           Open admin portal (5174)

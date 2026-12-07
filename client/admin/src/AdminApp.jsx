@@ -12,7 +12,7 @@ import { useModalFocus } from '../../src/hooks/useModalFocus';
 import BrandMark from '../../src/components/BrandMark';
 import { useSlidingIndicator } from '../../src/components/MotionPrimitives';
 
-const API = 'http://localhost:5000';
+const API = import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app';
 
 const INPUT_CLS =
   'w-full px-3 py-2 bg-white border border-[#0F172A]/15 rounded-lg text-sm text-[#0F172A] placeholder:text-[#94A3B8] focus:outline-none focus:border-[#C2410C] focus:ring-1 focus:ring-[#C2410C] transition-colors duration-150';
@@ -2090,7 +2090,7 @@ export default function AdminApp() {
       setPassword('');
     } catch (err) {
       const msg = !err.response
-        ? 'Cannot reach backend server on http://localhost:5000. Ensure the server is running.'
+        ? 'Cannot reach the deployed backend server. Please try again.'
         : err.response.data?.message || 'Login failed. Check your credentials.';
       setLoginError(msg);
       requestAnimationFrame(() => loginErrorRef.current?.focus());
@@ -2207,7 +2207,7 @@ export default function AdminApp() {
 
           <div className="px-8 py-4 bg-[#F8FAFC] text-center border-t border-[#0F172A]/[0.08]">
             <a
-              href="http://localhost:5173"
+              href="https://gharkazaiqa-customer.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs text-[#475569] hover:text-[#0F172A] inline-flex items-center gap-1.5 font-medium transition-colors duration-150"
@@ -2241,7 +2241,7 @@ export default function AdminApp() {
 
           <div className="flex items-center gap-4">
             <a
-              href="http://localhost:5173"
+              href="https://gharkazaiqa-customer.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden md:inline-flex items-center gap-1.5 text-xs text-[#475569] hover:text-[#0F172A] px-2.5 py-1.5 rounded-lg hover:bg-[#F1F5F9] transition-colors duration-150"

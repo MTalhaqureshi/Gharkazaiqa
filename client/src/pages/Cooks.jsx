@@ -9,7 +9,7 @@ const Cooks = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    axios.get(`${import.meta.env.VITE_API_URL || 'http://localhost:5000'}/api/cooks`)
+    axios.get(`${import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app'}/api/cooks`)
       .then((res) => {
         setCooks(res.data);
         setLoading(false);

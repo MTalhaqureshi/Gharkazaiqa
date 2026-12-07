@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Link } from 'react-router-dom';
 import { KeyRound, Mail, Phone, Eye, EyeOff, CheckCircle2, ShieldCheck, Check } from 'lucide-react';
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API = import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app';
 
 const steps = ['Verify identity', 'OTP and password', 'Done'];
 

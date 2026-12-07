@@ -92,7 +92,7 @@ const Navbar = () => {
           )}
           {user && user.role === 'admin' && (
             <a
-              href="http://localhost:5174"
+              href="https://gharkazaiqa-admin.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               className="relative z-10 ml-2 px-3 py-1.5 rounded-lg text-[13px] font-medium text-brand-goldInk bg-brand-goldSoft hover:bg-[#FDE68A] transition-colors duration-200"

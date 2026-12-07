@@ -7,7 +7,7 @@ import { Link } from 'react-router-dom';
 import FeedbackModal from '../components/FeedbackModal';
 import ConfirmationModal from '../components/ConfirmationModal';
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API = import.meta.env.VITE_API_URL || 'https://gharkazaiqa-api.vercel.app';
 
 const CancellationTimer = ({ createdAt, onExpired }) => {
   const [timeLeft, setTimeLeft] = useState(() => {
